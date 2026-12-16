@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101d32">
+<title>Моё первое резюме</title>
+<style>
+:root{--navy:#14243b;--navy2:#203b5c;--ink:#202a36;--muted:#667386;--line:#dce3eb;--bg:#f3f6f9;--white:#fff;--accent:#d69b45;--soft:#eaf0f6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,textarea{font:inherit}button{cursor:pointer}.topbar{height:68px;background:var(--navy);color:white;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,20px);position:sticky;top:0;z-index:5;box-shadow:0 3px 18px #10203925}.brand{display:flex;gap:11px;align-items:center;font-weight:750;letter-spacing:.1px}.brandmark{width:34px;height:34px;border:1px solid #ffffff70;border-radius:9px;display:grid;place-items:center;color:var(--accent);font-size:19px}.nav{display:flex;gap:24px}.nav a{color:#dbe4ef;text-decoration:none;font-size:14px}.nav a:hover{color:white}.hero{background:linear-gradient(112deg,#101d32 0%,#1e3857 70%,#294766 100%);color:white;position:relative;overflow:hidden;padding:74px max(7vw,22px) 82px;min-height:390px}.hero:after{content:"";position:absolute;right:5%;top:32px;width:340px;height:340px;border:1px solid #ffffff18;transform:rotate(35deg);background:repeating-linear-gradient(90deg,transparent 0 42px,#ffffff0b 43px 44px),repeating-linear-gradient(0deg,transparent 0 42px,#ffffff0b 43px 44px);border-radius:24px}.hero-inner{max-width:1120px;margin:auto;position:relative;z-index:1}.eyebrow{color:#e5b66e;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.04;max-width:650px;margin:17px 0}.hero p{color:#d5deea;max-width:590px;font-size:17px;margin:0 0 28px}.btn{border:0;border-radius:9px;padding:12px 19px;font-weight:700;transition:.18s;display:inline-flex;align-items:center;justify-content:center;gap:8px}.btn-primary{background:var(--accent);color:#182438}.btn-primary:hover{background:#e5b66e;transform:translateY(-1px)}.btn-outline{background:transparent;border:1px solid #aebdd0;color:white}.btn-outline:hover{background:#ffffff12}.btn-dark{background:var(--navy);color:white}.btn-light{background:#edf2f7;color:var(--navy);border:1px solid var(--line)}.btn:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #d69b4580;outline-offset:2px}.wrap{max-width:1160px;margin:auto;padding:52px 22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:25px}.section-head h2{font-size:30px;color:var(--navy);margin:5px 0}.section-head p{margin:0;color:var(--muted)}.tag{font-size:11px;font-weight:800;color:#9a6b27;letter-spacing:1.4px;text-transform:uppercase}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:-26px;position:relative;z-index:2}.feature{background:white;border:1px solid var(--line);border-radius:13px;padding:20px;box-shadow:0 9px 28px #172a4010}.feature-icon{width:38px;height:38px;border-radius:10px;background:#edf2f7;color:var(--navy2);display:grid;place-items:center;font-size:18px}.feature h3{margin:12px 0 4px;color:var(--navy)}.feature p{margin:0;color:var(--muted);font-size:13px}.builder{background:#e9eef4;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.builder-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,.9fr);gap:22px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:23px;box-shadow:0 5px 20px #14243b08}.panel h3{margin:0 0 18px;color:var(--navy);font-size:18px}.form-section{padding:18px 0;border-top:1px solid #edf0f4}.form-section:first-of-type{border-top:0;padding-top:0}.form-section h4{margin:0 0 13px;color:var(--navy2);font-size:14px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:700;color:#566477}.field input,.field textarea{width:100%;border:1px solid #d9e0e8;border-radius:8px;padding:10px 11px;background:#fbfcfd;color:var(--ink);min-width:0}.field textarea{min-height:82px;resize:vertical}.field input[type=file]{padding:7px;font-size:12px}.hint{font-size:11px;color:#7a8797}.form-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.preview-sticky{position:sticky;top:88px}.preview-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.preview-top h3{margin:0}.resume{background:white;border:1px solid #dce2e9;box-shadow:0 8px 26px #16283d12;padding:30px;min-height:650px;color:#273344}.resume-head{display:flex;gap:18px;align-items:center;border-bottom:2px solid var(--navy);padding-bottom:20px}.avatar{width:86px;height:100px;border-radius:8px;background:#edf1f5;display:grid;place-items:center;overflow:hidden;flex-shrink:0;color:#8a97a7;font-size:26px}.avatar img{width:100%;height:100%;object-fit:cover}.resume h2{font-size:24px;line-height:1.15;color:var(--navy);margin:0 0 5px;overflow-wrap:anywhere}.resume-role{color:#9a6b27;font-weight:750;font-size:13px}.contact{font-size:11px;color:#667386;margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 10px}.resume-block{margin-top:19px}.resume-block h3{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:var(--navy);border-bottom:1px solid #dce3eb;padding-bottom:6px;margin:0 0 8px}.resume-block p{font-size:12px;line-height:1.55;margin:0;white-space:pre-line;overflow-wrap:anywhere}.resume-empty{color:#9aa5b2;font-style:italic}.resume-footer{font-size:9px;color:#9aa5b2;margin-top:24px;text-align:right}.examples{background:white}.example-card{display:grid;grid-template-columns:1fr auto;gap:15px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:20px}.example-card h3{margin:0;color:var(--navy)}.example-card p{margin:5px 0 0;color:var(--muted);font-size:13px}.note{background:#f8f4ec;border:1px solid #eee1ca;border-radius:10px;padding:15px;color:#6e5733;font-size:13px;margin-top:17px}.footer{background:var(--navy);color:#d8e1eb;padding:28px 22px;text-align:center;font-size:12px}.footer strong{color:white}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#172a40;color:white;padding:11px 17px;border-radius:9px;box-shadow:0 6px 25px #0003;opacity:0;pointer-events:none;transition:.2s;z-index:20;font-size:13px}.toast.show{opacity:1}.mobile-preview{display:none}
+@media(max-width:850px){.builder-grid{grid-template-columns:1fr}.preview-sticky{position:static}.features{grid-template-columns:1fr}.hero{padding-top:56px}.hero:after{right:-190px}.nav{gap:12px}.nav a{font-size:12px}}
+@media(max-width:560px){.topbar{height:auto;min-height:60px;padding:12px 17px;align-items:flex-start}.nav{gap:9px;flex-wrap:wrap;justify-content:flex-end;max-width:175px}.nav a{font-size:11px}.brand{font-size:13px}.hero{padding:53px 20px 70px}.hero p{font-size:15px}.wrap{padding:38px 15px}.section-head{display:block}.section-head h2{font-size:25px}.panel{padding:17px}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.resume{padding:19px;min-height:580px}.resume-head{gap:12px}.avatar{width:68px;height:82px}.resume h2{font-size:20px}.example-card{grid-template-columns:1fr}.example-card .btn{width:100%}.preview-top{align-items:flex-start;gap:8px}.preview-top .btn{padding:9px 10px;font-size:12px}}
+@media print{body{background:white}.topbar,.hero,.features,.builder .section-head,.panel:not(.preview-panel),.preview-top,.examples,.footer,.toast{display:none!important}.builder{background:white;border:0}.wrap{padding:0;max-width:none}.builder-grid{display:block}.preview-sticky{position:static}.preview-panel{border:0;box-shadow:none;padding:0}.resume{border:0;box-shadow:none;padding:14mm;min-height:0;width:100%;}.resume-footer{display:none}@page{size:A4;margin:0}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brandmark">⌂</span> Моё первое резюме</div>
+  <nav class="nav"><a href="#about">О проекте</a><a href="#builder">Конструктор</a><a href="#example">Пример</a></nav>
+</header>
+<section class="hero" id="about">
+  <div class="hero-inner">
+    <div class="eyebrow">Инструмент для старта карьеры</div>
+    <h1>Твоё первое резюме.<br>Твой первый шаг.</h1>
+    <p>Создай понятное и профессиональное резюме для трудоустройства в строительной отрасли. Даже если у тебя пока нет большого опыта работы.</p>
+    <a class="btn btn-primary" href="#builder">Создать резюме <span>→</span></a>
+  </div>
+</section>
+<main>
+<section class="wrap" style="padding-top:42px;padding-bottom:45px">
+  <div class="features">
+    <article class="feature"><div class="feature-icon">▤</div><h3>Просто заполнить</h3><p>Пошаговая форма подскажет, какие сведения указать выпускнику колледжа.</p></article>
+    <article class="feature"><div class="feature-icon">◫</div><h3>Видно сразу</h3><p>Готовое резюме обновляется одновременно с заполнением полей.</p></article>
+    <article class="feature"><div class="feature-icon">↓</div><h3>Готово к отправке</h3><p>Сохрани результат в PDF и отправляй работодателю.</p></article>
+  </div>
+</section>
+<section class="builder" id="builder">
+ <div class="wrap">
+  <div class="section-head"><div><div class="tag">Конструктор</div><h2>Составь своё резюме</h2><p>Заполни поля. Предпросмотр справа обновится автоматически.</p></div></div>
+  <div class="builder-grid">
+   <div class="panel">
+    <h3>Данные кандидата</h3>
+    <form id="resumeForm">
+     <div class="form-section"><h4>01 / Личная информация</h4><div class="fields">
+      <div class="field full"><label for="name">Фамилия, имя, отчество</label><input id="name" placeholder="Например, Иванов Иван Иванович"></div>
+      <div class="field"><label for="age">Возраст</label><input id="age" type="number" min="14" max="99" placeholder="20"></div>
+      <div class="field"><label for="city">Город проживания</label><input id="city" placeholder="Тюмень"></div>
+      <div class="field"><label for="phone">Телефон</label><input id="phone" type="tel" placeholder="+7 (900) 000-00-00"></div>
+      <div class="field"><label for="email">Электронная почта</label><input id="email" type="email" placeholder="mail@example.ru"></div>
+      <div class="field full"><label for="photo">Фотография (необязательно)</label><input id="photo" type="file" accept="image/*"><span class="hint">Выбери портретное фото. Оно останется только в этом браузере.</span></div>
+     </div></div>
+     <div class="form-section"><h4>02 / Цель трудоустройства</h4><div class="fields">
+      <div class="field full"><label for="position">Желаемая должность</label><input id="position" placeholder="Например, техник строительного участка"></div>
+     </div></div>
+     <div class="form-section"><h4>03 / Образование</h4><div class="fields">
+      <div class="field full"><label for="education">Учебное заведение</label><input id="education" placeholder="Название колледжа"></div>
+      <div class="field"><label for="specialty">Специальность</label><input id="specialty" value="Строительство и эксплуатация инженерных сооружений"></div>
+      <div class="field"><label for="grad">Год окончания</label><input id="grad" placeholder="2027"></div>
+     </div></div>
+     <div class="form-section"><h4>04 / Навыки и опыт</h4><div class="fields">
+      <div class="field full"><label for="skills">Профессиональные навыки</label><textarea id="skills" placeholder="Чтение строительных чертежей&#10;Контроль качества строительных работ&#10;Работа с технической документацией"></textarea></div>
+      <div class="field full"><label for="experience">Практический опыт и производственная практика</label><textarea id="experience" placeholder="Укажи место практики, задачи и чему ты научился. Если опыта нет, расскажи об учебных проектах."></textarea></div>
+      <div class="field full"><label for="software">Программы и инструменты</label><textarea id="software" placeholder="AutoCAD, MS Office, нивелир, рулетка"></textarea></div>
+      <div class="field full"><label for="qualities">Личные качества</label><textarea id="qualities" placeholder="Ответственность, внимательность, организованность"></textarea></div>
+      <div class="field full"><label for="extra">Дополнительная информация</label><textarea id="extra" placeholder="Готовность к обучению, водительские права, курсы и сертификаты"></textarea></div>
+     </div></div>
+     <div class="form-actions"><button class="btn btn-dark" type="button" id="saveBtn">Сохранить данные</button><button class="btn btn-light" type="button" id="clearBtn">Очистить форму</button></div>
+    </form>
+   </div>
+   <div class="preview-sticky">
+    <div class="preview-top"><h3>Предварительный просмотр</h3><button class="btn btn-primary" id="pdfBtn">Скачать PDF ↓</button></div>
+    <div class="panel preview-panel"><article class="resume" id="resumePreview">
+      <div class="resume-head"><div class="avatar" id="previewAvatar">Фото</div><div><h2 id="p-name">Твоё имя</h2><div class="resume-role" id="p-position">Желаемая должность</div><div class="contact" id="p-contact">Город · телефон · почта</div></div></div>
+      <div class="resume-block"><h3>Образование</h3><p id="p-education" class="resume-empty">Учебное заведение, специальность, год окончания</p></div>
+      <div class="resume-block"><h3>Профессиональные навыки</h3><p id="p-skills" class="resume-empty">Укажи навыки, которые пригодятся на выбранной должности.</p></div>
+      <div class="resume-block"><h3>Практический опыт</h3><p id="p-experience" class="resume-empty">Опиши производственную практику или учебные проекты.</p></div>
+      <div class="resume-block"><h3>Программы и инструменты</h3><p id="p-software" class="resume-empty">Добавь программы и инструменты, с которыми умеешь работать.</p></div>
+      <div class="resume-block"><h3>Личные качества</h3><p id="p-qualities" class="resume-empty">Укажи свои сильные стороны.</p></div>
+      <div class="resume-block"><h3>Дополнительная информация</h3><p id="p-extra" class="resume-empty">Добавь сведения, полезные работодателю.</p></div>
+      <div class="resume-footer">Резюме создано с помощью сервиса «Моё первое резюме»</div>
+    </article></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="examples wrap" id="example">
+ <div class="section-head"><div><div class="tag">Для ориентира</div><h2>Пример готового резюме</h2><p>Вымышленные данные выпускника строительной специальности.</p></div></div>
+ <div class="example-card"><div><h3>Алексей Смирнов</h3><p>Молодой специалист · техник строительного участка · Тюмень</p><p>В примере показано, как описать учебную практику и базовые навыки, если коммерческого опыта пока нет.</p></div><button class="btn btn-dark" id="exampleBtn">Загрузить пример в конструктор</button></div>
+ <div class="note"><strong>Совет:</strong> указывай только те навыки и программы, которыми действительно владеешь. Вместо фразы «нет опыта» опиши производственную практику, учебные задания и конкретные обязанности.</div>
+</section>
+</main>
+<footer class="footer"><strong>Моё первое резюме</strong><br>Учебный проект. Помощь выпускникам колледжей при подготовке резюме для строительной отрасли.</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const ids=['name','age','city','phone','email','position','education','specialty','grad','skills','experience','software','qualities','extra'];
+const $=id=>document.getElementById(id);
+let photoData='';
+function value(id){return $(id).value.trim()}
+function showToast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>t.classList.remove('show'),2400)}
+function setPreview(id,text,placeholder){const el=$('p-'+id);el.textContent=text||placeholder;el.classList.toggle('resume-empty',!text)}
+function updatePreview(){
+ const name=value('name')||'Твоё имя';
+ $('p-name').textContent=name;
+ $('p-position').textContent=value('position')||'Желаемая должность';
+ const contact=[value('city'),value('age')?value('age')+' лет':'',value('phone'),value('email')].filter(Boolean);
+ $('p-contact').textContent=contact.length?contact.join(' · '):'Город · телефон · почта';
+ const edu=[value('education'),value('specialty'),value('grad')?'Год окончания: '+value('grad'):''].filter(Boolean).join('\n');
+ setPreview('education',edu,'Учебное заведение, специальность, год окончания');
+ setPreview('skills',value('skills'),'Укажи навыки, которые пригодятся на выбранной должности.');
+ setPreview('experience',value('experience'),'Опиши производственную практику или учебные проекты.');
+ setPreview('software',value('software'),'Добавь программы и инструменты, с которыми умеешь работать.');
+ setPreview('qualities',value('qualities'),'Укажи свои сильные стороны.');
+ setPreview('extra',value('extra'),'Добавь сведения, полезные работодателю.');
+}
+ids.forEach(id=>$(id).addEventListener('input',updatePreview));
+$('photo').addEventListener('change',e=>{
+ const file=e.target.files&&e.target.files[0];if(!file)return;
+ if(!file.type.startsWith('image/')){showToast('Выбери файл изображения');return}
+ if(file.size>5*1024*1024){showToast('Размер фото должен быть до 5 МБ');e.target.value='';return}
+ const reader=new FileReader();reader.onload=()=>{photoData=reader.result;$('previewAvatar').innerHTML='';const img=document.createElement('img');img.src=photoData;img.alt='Фотография кандидата';$('previewAvatar').appendChild(img);save(false)};reader.readAsDataURL(file);
+});
+function collect(){const data={};ids.forEach(id=>data[id]=$(id).value);data.photo=photoData;return data}
+function save(notify=true){try{localStorage.setItem('firstResumeData',JSON.stringify(collect()));if(notify)showToast('Данные сохранены в этом браузере')}catch(e){if(notify)showToast('Не удалось сохранить данные. Уменьши размер фотографии.')}}
+function load(data){ids.forEach(id=>{if(data[id]!==undefined)$(id).value=data[id]});photoData=data.photo||'';$('previewAvatar').innerHTML='Фото';if(photoData){const img=document.createElement('img');img.src=photoData;img.alt='Фотография кандидата';$('previewAvatar').appendChild(img)}updatePreview()}
+try{const stored=localStorage.getItem('firstResumeData');if(stored)load(JSON.parse(stored));else updatePreview()}catch(e){updatePreview()}
+$('saveBtn').addEventListener('click',()=>save(true));
+$('clearBtn').addEventListener('click',()=>{if(!confirm('Очистить все поля и сохранённые данные?'))return;ids.forEach(id=>$(id).value='');photoData='';$('photo').value='';$('previewAvatar').textContent='Фото';localStorage.removeItem('firstResumeData');updatePreview();showToast('Форма очищена')});
+$('pdfBtn').addEventListener('click',()=>{updatePreview();window.print()});
+$('exampleBtn').addEventListener('click',()=>{
+ const sample={name:'Алексей Смирнов',age:'20',city:'Тюмень',phone:'+7 (900) 123-45-67',email:'a.smirnov@example.ru',position:'Техник строительного участка',education:'Тюменский колледж строительной отрасли',specialty:'Строительство и эксплуатация инженерных сооружений',grad:'2027',skills:'Чтение строительных чертежей и схем\nЗнание основных этапов строительных работ\nВедение простой технической документации\nСоблюдение требований охраны труда',experience:'Производственная практика в учебно-производственной мастерской, 2026.\nУчаствовал в измерении конструкций, знакомился с исполнительной документацией и контролем качества работ. Выполнял поручения мастера под руководством наставника.',software:'AutoCAD на базовом уровне\nMicrosoft Word и Excel\nРулетка, уровень, нивелир',qualities:'Ответственность\nВнимательность к деталям\nДисциплинированность\nГотовность учиться',extra:'Готов к обучению и работе под руководством опытного специалиста.'};
+ load(sample);save(false);document.querySelector('#builder').scrollIntoView({behavior:'smooth'});showToast('Пример загружен. Можешь изменить любые данные');
+});
+</script>
+</body>
+</html>
